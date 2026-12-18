@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mashia Thabo Solutions (Pty) Ltd - construction, building, renovations, project management, logistics and compressor services in Katlehong, Gauteng.">
+  <title>Mashia Thabo Solutions (Pty) Ltd | Building Solutions</title>
+  <style>
+    :root {
+      --navy: #101d2d;
+      --navy2: #172a40;
+      --gold: #e2ad45;
+      --cream: #f5f3ee;
+      --ink: #1d2935;
+      --muted: #647181;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, 90%); margin: auto; }
+    header { background: var(--navy); color: white; position: sticky; top: 0; z-index: 10; box-shadow: 0 3px 18px #0002; }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .2px; }
+    .mark { width: 43px; height: 43px; display: grid; place-items: center; border: 2px solid var(--gold); color: var(--gold); font-size: 15px; font-weight: 900; }
+    .brand small { display: block; color: #cbd4df; font-size: 10px; letter-spacing: 1.5px; font-weight: 600; }
+    nav { display: flex; align-items: center; gap: 25px; font-size: 14px; }
+    nav a:hover { color: var(--gold); }
+    .nav-cta, .btn { display: inline-block; background: var(--gold); color: #17202a; padding: 12px 19px; border-radius: 4px; font-weight: 800; }
+    .hero { color: white; background: linear-gradient(110deg, rgba(10,23,37,.96), rgba(15,35,54,.78)), linear-gradient(135deg,#40576b,#172a40); padding: 105px 0 100px; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 800; }
+    h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.08; max-width: 760px; margin: 18px 0; }
+    .hero p { color: #d7e0e9; max-width: 620px; font-size: 18px; margin: 0 0 30px; }
+    .btn-outline { display: inline-block; border: 1px solid #d5dce4; color: white; padding: 11px 18px; border-radius: 4px; margin-left: 9px; font-weight: 700; }
+    section { padding: 76px 0; }
+    .section-head { max-width: 690px; margin-bottom: 34px; }
+    h2 { font-size: clamp(28px,4vw,40px); line-height: 1.15; color: var(--navy); margin: 8px 0 13px; }
+    .section-head p, .about p { color: var(--muted); }
+    .services { background: var(--cream); }
+    .cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+    .card { background: white; padding: 25px 22px; border: 1px solid #e8e5de; border-radius: 7px; min-height: 205px; }
+    .card .num { color: var(--gold); font-weight: 900; font-size: 13px; letter-spacing: 1px; }
+    .card h3 { color: var(--navy); margin: 14px 0 8px; font-size: 19px; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
+    .feature-panel { background: var(--navy); color: white; padding: 35px; border-radius: 8px; border-left: 5px solid var(--gold); }
+    .feature-panel h3 { font-size: 25px; margin: 0 0 12px; }
+    .feature-panel p { color: #d1dbe5; margin: 0; }
+    .values { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
+    .values span { border: 1px solid #d8dfe6; border-radius: 30px; padding: 7px 12px; font-size: 13px; font-weight: 700; }
+    .callout { background: var(--navy2); color: white; padding: 58px 0; }
+    .callout-inner { display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+    .callout h2 { color: white; margin-bottom: 8px; }
+    .callout p { color: #d3dce6; margin: 0; }
+    .contact { background: var(--cream); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; }
+    .contact-box { background: white; border-radius: 7px; padding: 27px; border: 1px solid #e7e4dc; }
+    .contact-box h3 { margin-top: 0; color: var(--navy); }
+    .contact-line { padding: 11px 0; border-bottom: 1px solid #eceff1; }
+    .contact-line:last-child { border: 0; }
+    .contact-line strong { display: block; color: var(--navy); font-size: 13px; }
+    .contact-line span { color: var(--muted); }
+    footer { background: #0b1521; color: #d5dde5; padding: 25px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 850px) { .cards { grid-template-columns: repeat(2,1fr); } nav { gap: 13px; } }
+    @media (max-width: 620px) {
+      .nav { padding: 13px 0; align-items: flex-start; flex-direction: column; }
+      nav { width: 100%; overflow-x: auto; padding-bottom: 5px; white-space: nowrap; }
+      nav .nav-cta { display: none; }
+      .hero { padding: 75px 0; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 25px; }
+      .callout-inner { align-items: flex-start; flex-direction: column; }
+      .btn-outline { margin: 12px 0 0; }
+    }
+    @media (max-width: 420px) { .cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">
+        <span class="mark">MTS</span>
+        <span>MASHIA THABO SOLUTIONS<small>(PTY) LTD</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Reliable solutions. Practical results.</div>
+        <h1>Building solutions for projects that move forward.</h1>
+        <p>Mashia Thabo Solutions (Pty) Ltd provides construction and building support, renovations, project management, logistics and compressor services.</p>
+        <a class="btn" href="#services">Explore our services</a>
+        <a class="btn-outline" href="#contact">Contact the company</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">Who we are</div>
+          <h2>Practical support from planning to delivery.</h2>
+          <p>Mashia Thabo Solutions (Pty) Ltd is a solutions-focused company based in the Katlehong area of Gauteng, South Africa.</p>
+          <p>Our service areas include building and construction, renovation work, project management, logistics and compressor services. Contact the company to discuss your project requirements and confirm service availability.</p>
+          <div class="values"><span>Professional service</span><span>Project-focused</span><span>Practical solutions</span></div>
+        </div>
+        <div class="feature-panel">
+          <h3>One company. Multiple service areas.</h3>
+          <p>Whether you are planning building work, arranging project support or looking for logistics-related services, speak to our team about your needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we do</div>
+          <h2>Our services</h2>
+          <p>Explore the company's main service areas. Please contact us to discuss the scope, timing and availability for your project.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / BUILD</div><h3>Construction & Building</h3><p>Building and construction-related services for project requirements.</p></article>
+          <article class="card"><div class="num">02 / IMPROVE</div><h3>Renovations</h3><p>Renovation and improvement work to help refresh and improve spaces.</p></article>
+          <article class="card"><div class="num">03 / MANAGE</div><h3>Project Management</h3><p>Project coordination and management support to help work stay organised.</p></article>
+          <article class="card"><div class="num">04 / SUPPORT</div><h3>Logistics & Compressor Services</h3><p>Logistics support and compressor-related services. Contact us to confirm requirements.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="callout">
+      <div class="wrap callout-inner">
+        <div><div class="eyebrow">Have a project in mind?</div><h2>Let's discuss what you need.</h2><p>Get in touch with Mashia Thabo Solutions to discuss your requirements.</p></div>
+        <a class="btn" href="#contact">Contact us</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Contact Mashia Thabo Solutions</h2>
+          <p>For enquiries, service information or project discussions, contact the company using its verified business contact details.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3>Company information</h3>
+            <div class="contact-line"><strong>Business name</strong><span>Mashia Thabo Solutions (Pty) Ltd</span></div>
+            <div class="contact-line"><strong>Location</strong><span>Katlehong, Gauteng, South Africa</span></div>
+            <div class="contact-line"><strong>Services</strong><span>Construction, renovations, project management, logistics and compressor services</span></div>
+          </div>
+          <div class="contact-box">
+            <h3>Business contact details</h3>
+            <p style="color:#647181">Add the company's confirmed phone number, WhatsApp number and email address here before sharing this website publicly.</p>
+            <div class="contact-line"><strong>Phone / WhatsApp</strong><span>Business number to be added</span></div>
+            <div class="contact-line"><strong>Email</strong><span>Business email to be added</span></div>
+            <div class="contact-line"><strong>Office address</strong><span>Confirm the full business address with the company</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Mashia Thabo Solutions (Pty) Ltd. All rights reserved.</span>
+      <span>Katlehong, Gauteng, South Africa</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
